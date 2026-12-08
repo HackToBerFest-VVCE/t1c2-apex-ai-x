@@ -6,7 +6,7 @@ export const useApp = () => useContext(AppContext);
 
 const DEFAULT_LAYERS = {
   landslideRisk: true,
-  rainfall: false,
+  rainfall: true,
   soilMoisture: false,
   slopeGradient: false,
   landCover: false,
@@ -17,8 +17,8 @@ const DEFAULT_LAYERS = {
 };
 
 const DEFAULT_SETTINGS = {
-  alertNotifications: true,
-  emailNotifications: true,
+  alertNotifications: false,
+  emailNotifications: false,
   fieldReportNotifications: true,
   autoRefresh: true,
   darkMode: true,
@@ -26,23 +26,24 @@ const DEFAULT_SETTINGS = {
 
 export function AppProvider({ children }) {
   const [user, setUser] = useState(() => {
-    const raw = localStorage.getItem("jatayu_user");
+    const raw = localStorage.getItem("bhukavach_user");
     return raw ? JSON.parse(raw) : null;
   });
   const [reports, setReports] = useState(INITIAL_REPORTS);
   const [layers, setLayers] = useState(DEFAULT_LAYERS);
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
-  const [selectedLocationId, setSelectedLocationId] = useState("dima-hasao");
+  const [selectedLocationId, setSelectedLocationId] = useState("kerala-wayanad");
+  const [selectedRegion, setSelectedRegion] = useState("All");
   const [reportCounter, setReportCounter] = useState(56);
 
   useEffect(() => {
-    if (user) localStorage.setItem("jatayu_user", JSON.stringify(user));
-    else localStorage.removeItem("jatayu_user");
+    if (user) localStorage.setItem("bhukavach_user", JSON.stringify(user));
+    else localStorage.removeItem("bhukavach_user");
   }, [user]);
 
   const login = (username, password) => {
     if (username.trim().toLowerCase() === "admin" && password === "admin123") {
-      setUser({ name: "S. Sharma", initial: "S", role: "Command Officer", username: "admin" });
+      setUser({ name: "S. Sharma", initial: "S", role: "National Geo-Hazard Officer", username: "admin" });
       return { ok: true };
     }
     return { ok: false, error: "Invalid credentials. Use admin / admin123." };
@@ -54,7 +55,7 @@ export function AppProvider({ children }) {
   const toggleSetting = (key) => setSettings((p) => ({ ...p, [key]: !p[key] }));
 
   const addReport = (report) => {
-    const id = `MFR-2025-${String(reportCounter).padStart(4, "0")}`;
+    const id = `BK-2026-${String(reportCounter).padStart(4, "0")}`;
     setReportCounter((c) => c + 1);
     const full = { id, status: "Submitted", aiStatus: "Pending", confidence: 0, riskImpact: "—", ...report };
     setReports((p) => [full, ...p]);
@@ -71,9 +72,10 @@ export function AppProvider({ children }) {
       layers, toggleLayer,
       settings, toggleSetting,
       selectedLocationId, setSelectedLocationId,
+      selectedRegion, setSelectedRegion,
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [user, reports, layers, settings, selectedLocationId]
+    [user, reports, layers, settings, selectedLocationId, selectedRegion]
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

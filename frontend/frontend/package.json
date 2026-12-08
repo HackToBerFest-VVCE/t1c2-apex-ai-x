@@ -1,7 +1,7 @@
 {
-  "name": "signalmesh-ai-frontend",
-  "version": "1.0.0",
-  "description": "SignalMesh AI — AI-Powered Disaster Intelligence Platform by Apex-AI-X",
+  "name": "bhukavach-ai-frontend",
+  "version": "2.0.0",
+  "description": "BhuKavach AI — Pan-India Landslide Risk & Terrain Intelligence Platform",
   "private": true,
   "dependencies": {
     "@hookform/resolvers": "5.0.1",

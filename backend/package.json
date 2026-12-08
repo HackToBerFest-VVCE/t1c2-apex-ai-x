@@ -1,22 +1,20 @@
 {
-  "name": "signalmesh-ai-backend",
-  "version": "1.0.0",
-  "description": "SignalMesh AI secure backend API for Snowflake integration",
+  "name": "bhukavach-ai-backend",
+  "version": "2.0.0",
+  "description": "BhuKavach AI — Pan-India Landslide Risk & Terrain Intelligence Backend API (Self-Contained Synthetic Engine)",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
   },
-  "keywords": ["signalmesh", "disaster", "landslide", "snowflake", "api"],
-  "author": "Apex-AI-X",
+  "keywords": ["bhukavach", "landslide", "india", "disaster-intelligence", "geospatial", "api"],
+  "author": "BhuKavach AI Team",
   "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "snowflake-sdk": "^1.11.0",
     "axios": "^1.6.0",
-    "firebase-admin": "^12.0.0",
     "node-cache": "^5.1.2",
     "ws": "^8.14.2"
   },

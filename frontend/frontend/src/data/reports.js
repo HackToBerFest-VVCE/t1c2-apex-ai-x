@@ -1,8 +1,8 @@
 export const INITIAL_REPORTS = [
-  { id: "MFR-2025-0052", locationId: "dima-hasao", location: "Dima Hasao, Assam", submittedBy: "S. Sharma", date: "03 May 2025", observation: "Cracks on ground", aiStatus: "Verified", confidence: 82, riskImpact: "High → Very High", status: "Verified" },
-  { id: "MFR-2025-0053", locationId: "champhai", location: "Champhai, Mizoram", submittedBy: "R. Lalthang", date: "03 May 2025", observation: "Water seepage", aiStatus: "Verified", confidence: 76, riskImpact: "Moderate → High", status: "Verified" },
-  { id: "MFR-2025-0054", locationId: "west-garo-hills", location: "West Garo Hills, Meghalaya", submittedBy: "D. Marak", date: "02 May 2025", observation: "Slope deformation", aiStatus: "Pending", confidence: 0, riskImpact: "—", status: "Submitted" },
-  { id: "MFR-2025-0055", locationId: "peren", location: "Peren, Nagaland", submittedBy: "K. Angami", date: "02 May 2025", observation: "Rockfall", aiStatus: "Flagged", confidence: 41, riskImpact: "No change", status: "Flagged" },
+  { id: "BK-2026-0052", locationId: "kerala-wayanad", location: "Wayanad, Kerala", submittedBy: "A. Nair", date: "03 Dec 2026", observation: "Cracks on ground", aiStatus: "Verified", confidence: 88, riskImpact: "Very High → Extreme", status: "Verified" },
+  { id: "BK-2026-0053", locationId: "uttarakhand-chamoli", location: "Chamoli, Uttarakhand", submittedBy: "R. Rawat", date: "03 Dec 2026", observation: "Water seepage", aiStatus: "Verified", confidence: 81, riskImpact: "High → Very High", status: "Verified" },
+  { id: "BK-2026-0054", locationId: "maharashtra-raigad-irshalwadi-mahad", location: "Raigad (Irshalwadi/Mahad), Maharashtra", submittedBy: "S. Kulkarni", date: "02 Dec 2026", observation: "Slope deformation", aiStatus: "Pending", confidence: 0, riskImpact: "—", status: "Submitted" },
+  { id: "BK-2026-0055", locationId: "assam-dima-hasao", location: "Dima Hasao, Assam", submittedBy: "K. Bora", date: "02 Dec 2026", observation: "Rockfall", aiStatus: "Verified", confidence: 79, riskImpact: "Moderate → High", status: "Verified" },
 ];
 
 export const OBSERVATION_TYPES = [

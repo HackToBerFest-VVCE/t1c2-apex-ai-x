@@ -1,0 +1,33 @@
+event_id,year,month,region,state,district,location,latitude,longitude,trigger,slide_type,severity,fatalities_est
+EVT-IN-001,2024,July,South,Kerala,Wayanad,Meppadi / Mundakkai-Chooralmala,11.49,76.16,Extreme Monsoon Cloudburst (572mm/48h),Debris Flow,Critical,254
+EVT-IN-002,2024,July,South,Karnataka,Uttara Kannada,Shirur (NH-66 Ankola),14.58,74.36,Slope Saturation & Unengineered Highway Cut,Translational Rock-Debris Slide,High,11
+EVT-IN-003,2023,October,Northeast,Sikkim,Mangan,South Lhonak / Chungthang Teesta,27.6,88.64,GLOF + Intense Himalayan Precipitation,Debris Flow & Bank Failure,Critical,77
+EVT-IN-004,2023,August,North,Himachal Pradesh,Shimla,Summer Hill & Krishna Nagar,31.11,77.14,Unprecedented Monsoon + Urban Drainage Failure,Debris & Mudslide,Critical,21
+EVT-IN-005,2023,July,West,Maharashtra,Raigad,Irshalwadi (Khalapur),18.92,73.23,Continuous Heavy Konkan Rainfall (499mm/72h),Deep-Seated Mudslide,Critical,84
+EVT-IN-006,2023,January,North,Uttarakhand,Chamoli,Joshimath Subsidence Zone,30.55,79.56,Subsurface Aquifer Rupture & Slope Creep,Land Subsidence & Creep,High,0
+EVT-IN-007,2022,June,Northeast,Manipur,Noney,Tupul Railway Construction Site,24.84,93.62,Monsoon Rain + Slope Cutting,Rotational Earth Slide,Critical,61
+EVT-IN-008,2021,July,West,Maharashtra,Raigad,Taliye (Mahad),18.23,73.49,Extreme Konkan Rainfall,Debris Avalanche,Critical,87
+EVT-IN-009,2021,July,West,Maharashtra,Satara,Ambeghar & Mirgaon (Patan),17.37,73.85,Heavy Western Ghats Rain,Slope Failure,High,28
+EVT-IN-010,2021,August,North,Himachal Pradesh,Kinnaur,Nigulsari (NH-5),31.56,77.88,Fractured Gneiss + Freeze-Thaw Stress,Rock Avalanche,Critical,28
+EVT-IN-011,2021,October,South,Kerala,Kottayam,Koottickal & Kokkayar,9.6,76.89,Cloudburst-Induced Flash Runoff,Debris Flow,High,22
+EVT-IN-012,2020,August,South,Kerala,Idukki,Pettimudi (Munnar),10.17,77.01,616mm Rainfall in 24 Hours,Debris Flow,Critical,66
+EVT-IN-013,2019,August,South,Kerala,Malappuram,Kavalappara,11.41,76.26,Soil Piping & Extreme Monsoon,Earth Flow,Critical,59
+EVT-IN-014,2018,August,South,Karnataka,Kodagu,Makkanduru & Hattihole,12.48,75.73,Extreme Coorg Monsoon + Coffee Slope Cuts,Multi-Point Mudslides,Critical,20
+EVT-IN-015,2018,August,South,Kerala,Wayanad,Vythiri & Kurichiarmala,11.55,76.02,Prolonged Antecedent Rain,Debris Slide,High,18
+EVT-IN-016,2017,August,North,Himachal Pradesh,Mandi,Kotrupi (NH-154),31.9,76.89,Cloudburst on Saturated Shale,Massive Debris Slide,Critical,46
+EVT-IN-017,2015,July,East,West Bengal,Kalimpong,Mirik / Tingling & 8th Mile,26.89,88.18,Cyclonic Moisture + Steep Phyllite,Debris Flow,High,38
+EVT-IN-018,2014,July,West,Maharashtra,Pune,Malin (Ambegaon),19.16,73.68,Heavy Rainfall + Agricultural Terracing,Mudslide,Critical,151
+EVT-IN-019,2013,June,North,Uttarakhand,Rudraprayag,Kedarnath / Rambara,30.73,79.07,Cloudburst & Moraine Breach,Debris Avalanche,Critical,500
+EVT-IN-020,2011,September,Northeast,Sikkim,Mangan,M6.9 Earthquake Triggered Slides,27.72,88.06,Seismic Shaking (Mw 6.9) + Wet Slopes,Co-seismic Rockslides,Critical,60
+EVT-IN-021,2009,November,South,Tamil Nadu,The Nilgiris,Coonoor / Marapalam & Ooty,11.35,76.8,NE Monsoon Cloudburst (820mm/72h),300+ Shallow Slides,Critical,42
+EVT-IN-022,2022,May,Northeast,Assam,Dima Hasao,Haflong-New Haflong Rail Line,25.17,93.02,Pre-monsoon Cloudburst on Barail Shale,Track Washout & Slide,High,12
+EVT-IN-023,2022,July,Northeast,Meghalaya,East Khasi Hills,Mawsynram-Cherrapunji Road,25.28,91.7,Record Extreme Daily Rainfall,Rock & Debris Fall,High,6
+EVT-IN-024,2023,July,North,Jammu & Kashmir,Ramban,Panthial / Dalwas NH-44,33.24,75.2,Fractured Murree Shale + Road Widening,Rockslide,High,4
+EVT-IN-025,2024,June,Northeast,Mizoram,Aizawl,Melthum / Hlimen Quarry,23.69,92.71,Cyclone Remal Rainfall + Sandstone Quarry,Quarry Collapse,Critical,29
+EVT-IN-026,2023,August,East,West Bengal,Darjeeling,Paglajhora NH-55,26.88,88.29,Continuous Sub-Himalayan Monsoon,Creep & Subsidence,High,2
+EVT-IN-027,2022,August,North,Himachal Pradesh,Chamba,Bharmour Corridor,32.44,76.53,Cloudburst & Steep Gorges,Flash Debris Flow,High,7
+EVT-IN-028,2021,September,East,Odisha,Gajapati,Mahendragiri Foothills (Gulab),18.96,84.36,Cyclone Gulab Heavy Downpour,Slope Washout,Moderate,3
+EVT-IN-029,2020,July,West,Goa,South Goa,Anmod Ghat (NH-748),15.35,74.32,Extreme Konkan Monsoon,Slope Debris Slide,Moderate,1
+EVT-IN-030,2022,October,South,Andhra Pradesh,Alluri Sitharama Raju,Araku-Ananthagiri Ghat,18.23,83.02,Cyclonic Depression + Ghat Road Cut,Boulder & Mud Slide,Moderate,2
+EVT-IN-031,2021,June,Northeast,Arunachal Pradesh,Papum Pare,Itanagar-Banderdewa NH-415,27.1,93.68,Intense Foothill Monsoon,Earth Slump,High,4
+EVT-IN-032,2023,July,Northeast,Nagaland,Kohima,Old KMC Dumping / NH-29 Chumoukedima,25.76,93.84,Monsoon Rain + Weak Flysch Rock,Rockfall & Slide,High,5

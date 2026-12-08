@@ -20,11 +20,16 @@ export default function DataLayers() {
 
   return (
     <div className="px-4 sm:px-6 lg:px-8 py-6">
-      <div className="flex items-center justify-between mb-5">
-        <p className="text-slate-400 text-sm">Toggle layers to control what appears on the interactive map.</p>
-        <button onClick={() => navigate("/map")} className="flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300 font-medium" data-testid="datalayers-open-map">
-          Open Map <ArrowRight className="h-4 w-4" />
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <p className="text-slate-400 text-sm">Toggle geospatial layers on the Pan-India map or browse raw satellite rasters in Dataset &amp; Satellite.</p>
+        <div className="flex items-center gap-4">
+          <button onClick={() => navigate("/dataset")} className="flex items-center gap-1.5 text-sm text-cyan-400 hover:text-cyan-300 font-medium">
+            Satellite Rasters <ArrowRight className="h-4 w-4" />
+          </button>
+          <button onClick={() => navigate("/map")} className="flex items-center gap-1.5 text-sm text-blue-400 hover:text-blue-300 font-medium" data-testid="datalayers-open-map">
+            Open Map <ArrowRight className="h-4 w-4" />
+          </button>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">

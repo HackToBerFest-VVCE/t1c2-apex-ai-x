@@ -177,7 +177,7 @@ export default function EmergencyAlert() {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'Emergency Alert - SignalMesh AI',
+          title: 'Emergency Alert - BhuKavach AI',
           text: shareText,
           url: shareUrl
         });
@@ -381,7 +381,7 @@ export default function EmergencyAlert() {
           {/* Disclaimer */}
           <div className="mt-6 p-3 bg-gray-900 rounded-lg text-center">
             <p className="text-xs text-gray-400">
-              SignalMesh AI Emergency Alert System | Alert ID: {alertData.id}
+              BhuKavach AI Emergency Alert System | Alert ID: {alertData.id}
               <br />
               For life-threatening emergencies, call 112 immediately
             </p>
